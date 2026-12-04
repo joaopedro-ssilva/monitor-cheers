@@ -236,11 +236,15 @@ pytest
 
 ## 5. Demonstração (resultados)
 
-<!-- Adicione aqui os prints do celular, por exemplo:
-![Resumo no Telegram](docs/img/resumo.png)
-![Alertas](docs/img/alertas.png)
+**Alertas e resumo recebidos no Telegram** (simulação, 4 dias antes do evento):
+
+![Alertas e resumo no Telegram](docs/img/telegram-alertas.png)
+
+<!-- Print da resiliencia (alerta de falha + recuperacao):
 ![Falha e recuperação](docs/img/falha.png)
 -->
+
+Exemplos das mensagens em texto:
 
 **Resumo periódico** (simulação, 3 dias antes do evento):
 
