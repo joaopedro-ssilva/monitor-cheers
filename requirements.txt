@@ -1,0 +1,11 @@
+# Monitor (coletor + alertas)
+requests>=2.32
+python-dotenv>=1.0
+PyYAML>=6.0
+
+# Simulador da API (FastAPI + servidor ASGI)
+fastapi>=0.115
+uvicorn>=0.32
+
+# Testes
+pytest>=8.0

@@ -1,0 +1,500 @@
+{
+  "nome": "Festa Latina (exemplo)",
+  "data_evento": "2026-11-27",
+  "observacao": "Dados anonimizados derivados de um evento real: nomes e ids trocados e quantidades com variacao aleatoria de +-20%.",
+  "total": 786,
+  "lotes": [
+    {
+      "id": 1001,
+      "categoria": "COPO PERSONALIZADO - 550ml",
+      "lote": "COPO PERSONALIZADO",
+      "preco": 10.0,
+      "vendidos": 22
+    },
+    {
+      "id": 1002,
+      "categoria": "PISTA PRÉ VENDA + CORONITA",
+      "lote": "PISTA PRÉ-VENDA (Ganha uma coronita até 1h)",
+      "preco": 15.0,
+      "vendidos": 49
+    },
+    {
+      "id": 1003,
+      "categoria": "MEZANINO PRÉ VENDA (Open fernet y corona até 00:30)",
+      "lote": "MEZANINO PRÉ VENDA (Open fernet y corona até 00:30)",
+      "preco": 40.0,
+      "vendidos": 20
+    },
+    {
+      "id": 1004,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "1º LOTE PISTA",
+      "preco": 15.0,
+      "vendidos": 56
+    },
+    {
+      "id": 1005,
+      "categoria": "PISTA FEMININO",
+      "lote": "1º LOTE PISTA",
+      "preco": 20.0,
+      "vendidos": 10
+    },
+    {
+      "id": 1006,
+      "categoria": "PISTA MASCULINO",
+      "lote": "1º LOTE PISTA",
+      "preco": 25.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1007,
+      "categoria": "MEZANINO ESTUDANTE",
+      "lote": "1º LOTE MEZANINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "preco": 45.0,
+      "vendidos": 47
+    },
+    {
+      "id": 1008,
+      "categoria": "MEZANINO FEMININO",
+      "lote": "1º LOTE MEZANINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "preco": 50.0,
+      "vendidos": 4
+    },
+    {
+      "id": 1009,
+      "categoria": "MEZANINO MASCULINO",
+      "lote": "1º LOTE MEZANINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "preco": 55.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1010,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "2º LOTE PISTA",
+      "preco": 20.0,
+      "vendidos": 28
+    },
+    {
+      "id": 1011,
+      "categoria": "PISTA FEMININO",
+      "lote": "2º LOTE PISTA",
+      "preco": 25.0,
+      "vendidos": 6
+    },
+    {
+      "id": 1012,
+      "categoria": "PISTA MASCULINO",
+      "lote": "2º LOTE PISTA",
+      "preco": 30.0,
+      "vendidos": 5
+    },
+    {
+      "id": 1013,
+      "categoria": "MEZANINO ESTUDANTE",
+      "lote": "2º LOTE MEZANINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "preco": 50.0,
+      "vendidos": 28
+    },
+    {
+      "id": 1014,
+      "categoria": "Pista aniversário",
+      "lote": "Pista aniversario",
+      "preco": 15.0,
+      "vendidos": 7
+    },
+    {
+      "id": 1015,
+      "categoria": "MEZANINO ESTUDANTE",
+      "lote": "3º LOTE MEZANINO",
+      "preco": 55.0,
+      "vendidos": 14
+    },
+    {
+      "id": 1016,
+      "categoria": "MEZANINO FEMININO",
+      "lote": "3º LOTE MEZANINO",
+      "preco": 60.0,
+      "vendidos": 4
+    },
+    {
+      "id": 1017,
+      "categoria": "MEZANINO MASCULINO",
+      "lote": "3º LOTE MEZANINO",
+      "preco": 65.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1018,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "3º LOTE PISTA",
+      "preco": 25.0,
+      "vendidos": 50
+    },
+    {
+      "id": 1019,
+      "categoria": "PISTA FEMININO",
+      "lote": "3º LOTE PISTA",
+      "preco": 25.0,
+      "vendidos": 28
+    },
+    {
+      "id": 1020,
+      "categoria": "PISTA MASCULINO",
+      "lote": "3º LOTE PISTA",
+      "preco": 35.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1021,
+      "categoria": "PISTA ANIVERSÁRIO",
+      "lote": "PISTA ANIVERSÁRIO",
+      "preco": 15.0,
+      "vendidos": 2
+    },
+    {
+      "id": 1022,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "4º LOTE PISTA",
+      "preco": 30.0,
+      "vendidos": 78
+    },
+    {
+      "id": 1023,
+      "categoria": "PISTA FEMININO",
+      "lote": "4º LOTE PISTA",
+      "preco": 35.0,
+      "vendidos": 15
+    },
+    {
+      "id": 1024,
+      "categoria": "PISTA MASCULINO",
+      "lote": "4º LOTE PISTA",
+      "preco": 40.0,
+      "vendidos": 11
+    },
+    {
+      "id": 1025,
+      "categoria": "MEZANINO MASCULINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "4º LOTE MEZANINO",
+      "preco": 85.0,
+      "vendidos": 1
+    },
+    {
+      "id": 1026,
+      "categoria": "MEZANINO ESTUDANTE (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "4º LOTE MEZANINO",
+      "preco": 70.0,
+      "vendidos": 18
+    },
+    {
+      "id": 1027,
+      "categoria": "MEZANINO FEMININO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "4º LOTE MEZANINO",
+      "preco": 75.0,
+      "vendidos": 5
+    },
+    {
+      "id": 1028,
+      "categoria": "MEZANINO ANIVERSÁRIO",
+      "lote": "MEZANINO ANIVERSÁRIO",
+      "preco": 50.0,
+      "vendidos": 11
+    },
+    {
+      "id": 1029,
+      "categoria": "MEZANINO ANIVERSÁRIO",
+      "lote": "MEZANINO ANIVERSÁRIO",
+      "preco": 35.0,
+      "vendidos": 6
+    },
+    {
+      "id": 1030,
+      "categoria": "MEZANINO ESTUDANTE (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "5º LOTE MEZANINO",
+      "preco": 75.0,
+      "vendidos": 20
+    },
+    {
+      "id": 1031,
+      "categoria": "MEZANINO MASCULINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "5º LOTE MEZANINO",
+      "preco": 95.0,
+      "vendidos": 0
+    },
+    {
+      "id": 1032,
+      "categoria": "MEZANINO FEMININO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "5º LOTE MEZANINO",
+      "preco": 80.0,
+      "vendidos": 1
+    },
+    {
+      "id": 1033,
+      "categoria": "MEZANINO DESCONTO",
+      "lote": "MEZANINO DESCONTO",
+      "preco": 45.0,
+      "vendidos": 4
+    },
+    {
+      "id": 1034,
+      "categoria": "MEZANINO CORTESIA",
+      "lote": "MEZANINO CORTESIA",
+      "preco": 0.0,
+      "vendidos": 10
+    },
+    {
+      "id": 1035,
+      "categoria": "MEZANINO ESTUDANTE (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "ÚLTIMO LOTE MEZANINO",
+      "preco": 95.0,
+      "vendidos": 14
+    },
+    {
+      "id": 1036,
+      "categoria": "MEZANINO DESCONTO",
+      "lote": "MEZANINO DESCONTO",
+      "preco": 60.0,
+      "vendidos": 1
+    },
+    {
+      "id": 1037,
+      "categoria": "MEZANINO FEMINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "ÚLTIMO LOTE MEZANINO",
+      "preco": 110.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1038,
+      "categoria": "PISTA DESCONTO",
+      "lote": "PISTA DESCONTO",
+      "preco": 20.0,
+      "vendidos": 2
+    },
+    {
+      "id": 1039,
+      "categoria": "MEZANINO MASCULINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "ÚLTIMO LOTE MEZANINO",
+      "preco": 130.0,
+      "vendidos": 4
+    },
+    {
+      "id": 1040,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "5º LOTE PISTA",
+      "preco": 35.0,
+      "vendidos": 30
+    },
+    {
+      "id": 1041,
+      "categoria": "PISTA FEMININO",
+      "lote": "5º LOTE PISTA",
+      "preco": 40.0,
+      "vendidos": 4
+    },
+    {
+      "id": 1042,
+      "categoria": "PISTA MASCULINO",
+      "lote": "5º LOTE PISTA",
+      "preco": 50.0,
+      "vendidos": 4
+    },
+    {
+      "id": 1043,
+      "categoria": "PISTA MASCULINO",
+      "lote": "ÚLTIMO LOTE PISTA",
+      "preco": 55.0,
+      "vendidos": 12
+    },
+    {
+      "id": 1044,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "ÚLTIMO LOTE PISTA",
+      "preco": 40.0,
+      "vendidos": 45
+    },
+    {
+      "id": 1045,
+      "categoria": "PISTA FEMININO",
+      "lote": "ÚLTIMO LOTE PISTA",
+      "preco": 50.0,
+      "vendidos": 5
+    },
+    {
+      "id": 1046,
+      "categoria": "MEZANINO MASCULINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "LOTE EXTRA MEZANINO",
+      "preco": 150.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1047,
+      "categoria": "MEZANINO FEMININO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "LOTE EXTRA MEZANINO",
+      "preco": 120.0,
+      "vendidos": 3
+    },
+    {
+      "id": 1048,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "LOTE EXTRA PISTA",
+      "preco": 45.0,
+      "vendidos": 11
+    },
+    {
+      "id": 1049,
+      "categoria": "PISTA MASCULINO",
+      "lote": "LOTE EXTRA PISTA",
+      "preco": 60.0,
+      "vendidos": 2
+    },
+    {
+      "id": 1050,
+      "categoria": "PISTA FEMININO",
+      "lote": "LOTE EXTRA PISTA",
+      "preco": 55.0,
+      "vendidos": 1
+    },
+    {
+      "id": 1051,
+      "categoria": "PISTA ESTUDANTE",
+      "lote": "LOTE EXTRA PISTA",
+      "preco": 55.0,
+      "vendidos": 18
+    },
+    {
+      "id": 1052,
+      "categoria": "PISTA FEMININO",
+      "lote": "LOTE EXTRA PISTA",
+      "preco": 60.0,
+      "vendidos": 17
+    },
+    {
+      "id": 1053,
+      "categoria": "PISTA MASCULINO",
+      "lote": "LOTE EXTRA PISTA",
+      "preco": 70.0,
+      "vendidos": 28
+    },
+    {
+      "id": 1054,
+      "categoria": "MEZANINO MASCULINO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "LOTE EXTRA MEZANINO",
+      "preco": 190.0,
+      "vendidos": 0
+    },
+    {
+      "id": 1055,
+      "categoria": "MEZANINO FEMININO (OPEN FERNET E CORONA ATÉ 00H30) (Cópia)",
+      "lote": "LOTE EXTRA MEZANINO",
+      "preco": 120.0,
+      "vendidos": 0
+    },
+    {
+      "id": 1056,
+      "categoria": "MEZANINO FEMININO (OPEN FERNET E CORONA ATÉ 00H30)",
+      "lote": "LOTE EXTRA MEZANINO",
+      "preco": 140.0,
+      "vendidos": 1
+    },
+    {
+      "id": 1057,
+      "categoria": "LOTE HORA PISTA",
+      "lote": "LOTE HORA PISTA",
+      "preco": 90.0,
+      "vendidos": 6
+    },
+    {
+      "id": 1058,
+      "categoria": "LOTE HORA MEZANINO",
+      "lote": "LOTE HORA MEZANINO",
+      "preco": 200.0,
+      "vendidos": 0
+    }
+  ],
+  "vendas_por_dia": [
+    [
+      "2026-11-08",
+      48
+    ],
+    [
+      "2026-11-09",
+      72
+    ],
+    [
+      "2026-11-10",
+      30
+    ],
+    [
+      "2026-11-11",
+      21
+    ],
+    [
+      "2026-11-12",
+      29
+    ],
+    [
+      "2026-11-13",
+      15
+    ],
+    [
+      "2026-11-14",
+      6
+    ],
+    [
+      "2026-11-15",
+      12
+    ],
+    [
+      "2026-11-16",
+      38
+    ],
+    [
+      "2026-11-17",
+      34
+    ],
+    [
+      "2026-11-18",
+      8
+    ],
+    [
+      "2026-11-19",
+      12
+    ],
+    [
+      "2026-11-20",
+      15
+    ],
+    [
+      "2026-11-21",
+      11
+    ],
+    [
+      "2026-11-22",
+      30
+    ],
+    [
+      "2026-11-23",
+      27
+    ],
+    [
+      "2026-11-24",
+      44
+    ],
+    [
+      "2026-11-25",
+      59
+    ],
+    [
+      "2026-11-26",
+      94
+    ],
+    [
+      "2026-11-27",
+      179
+    ],
+    [
+      "2026-11-28",
+      2
+    ]
+  ]
+}

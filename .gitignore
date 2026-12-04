@@ -1,0 +1,17 @@
+# Credenciais e configuracao local: NUNCA versionar
+.env
+
+# Respostas reais da Cheers (contem dados do evento e de clientes)
+amostras/
+dados/referencias/
+
+# Banco local de snapshots
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

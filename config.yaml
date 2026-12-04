@@ -1,0 +1,44 @@
+# ------------------------------------------------------------------
+# Configuracao NAO secreta do monitor.
+# Segredos (tokens, chat id) ficam no .env, nunca aqui.
+# ------------------------------------------------------------------
+
+# Cada "modo" corresponde a uma fonte de dados, escolhida pela variavel FONTE no .env
+modos:
+  # Painel real da Cheers (uso em producao)
+  cheers:
+    evento:
+      nome: "LA NOCHE LATINA - VERANO"
+      data: "2026-11-27"          # data do evento (AAAA-MM-DD)
+    coleta_segundos: 600          # consulta a Cheers a cada 10 minutos
+    resumo_minutos: 120           # resumo no Telegram a cada 2 horas
+    pico_minimo: 15               # ingressos numa unica coleta para alertar "pico"
+    banco: "dados/monitor_cheers.db"
+
+  # Simulador local (desenvolvimento e apresentacao): 1 dia simulado = poucos segundos
+  simulador:
+    evento:
+      nome: "Festa Latina (simulação)"
+      data: "2026-11-27"
+    coleta_segundos: 10
+    resumo_minutos: 2
+    pico_minimo: 25
+    banco: "dados/monitor_simulador.db"
+
+# Evento passado usado na comparacao "a essa altura, o anterior tinha vendido X".
+# Gere o seu com: py scripts/salvar_referencia.py
+referencia: "dados/evento_exemplo.json"
+
+# Regras para interpretar os nomes dos lotes que vem da Cheers
+classificacao:
+  setores: [PISTA, MEZANINO, CAMAROTE, VIP, BACKSTAGE, FRONTSTAGE]
+  produtos: [COPO, CAMISETA, ABADA, ABADÁ, ESTACIONAMENTO]
+  cortesias: [CORTESIA]
+  correcoes:                      # erros de digitacao comuns nos nomes dos lotes
+    FEMINO: FEMININO
+    MASCULIN: MASCULINO
+
+alertas:
+  meta_passo: 100                 # avisa a cada 100 ingressos vendidos
+  meta_total: 900                 # objetivo de vendas do evento (0 para desligar)
+  falhas_para_alertar: 3          # coletas seguidas com erro antes de avisar

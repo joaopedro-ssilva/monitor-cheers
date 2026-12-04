@@ -1,0 +1,25 @@
+# Sobe o simulador + monitor:        docker compose up -d --build
+# So o monitor (modo real, FONTE=cheers no .env):  docker compose up -d --build monitor
+# Logs:                              docker compose logs -f monitor
+
+services:
+  simulador:
+    build: .
+    command: python -m simulador.servidor
+    env_file: .env
+    environment:
+      SIMULADOR_HOST: 0.0.0.0          # aceita conexoes de outros containers
+    ports:
+      - "8000:8000"                    # permite usar scripts/demo.py a partir do seu PC
+    restart: unless-stopped
+
+  monitor:
+    build: .
+    command: python -m app.main
+    env_file: .env
+    environment:
+      SIMULADOR_URL: http://simulador:8000   # nome do servico na rede interna do compose
+      TZ: America/Sao_Paulo                  # "hoje" e horarios no fuso do Brasil
+    volumes:
+      - ./dados:/app/dados             # banco SQLite fica no seu PC (sobrevive a reinicios)
+    restart: unless-stopped            # se cair, o Docker sobe de novo sozinho
